@@ -11,5 +11,5 @@ var (
 	ErrEmailIsEmpty = errors.New("empty email")
 
 	ErrPasswordIsEmpty = errors.New("empty password")
-	ErrPasswordTooLong = errors.New("password too long. The password must not exceed 72 bytes in UTF-8.")
+	ErrPasswordTooLong = errors.New("password too long. The password must not exceed 72 bytes in UTF-8")
 )
